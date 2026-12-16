@@ -1,0 +1,1174 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal Developer Portfolio of Darsh Patidar — Web Developer, UI/UX Designer & IoT Maker. 2nd Year B.Tech Student at Chameli Devi Group of Institutions, Indore." />
+  <title>Darsh Patidar | Web Developer, UI/UX Designer &amp; IoT Maker</title>
+
+  <!-- Google Fonts: Inter & Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Background Visual Layer -->
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-glow bg-glow--top"></div>
+    <div class="bg-glow bg-glow--mid"></div>
+  </div>
+
+  <!-- =========================================================
+       1. HEADER / NAVIGATION BAR
+  ========================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Darsh Patidar Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2L20 6.5V17.5L12 22L4 17.5V6.5L12 2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+            <path d="M9 8.5H12.5C14.433 8.5 16 10.067 16 12C16 13.933 14.433 15.5 12.5 15.5H9V8.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+            <circle cx="12" cy="12" r="1.2" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand-name">Darsh Patidar</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#live-demo" class="nav-link">Live Demo</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#achievements" class="nav-link">Achievements</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle Dark or Light Mode"
+          title="Toggle Dark / Light Theme"
+        >
+          <!-- Sun Icon (shown in dark mode to switch to light) -->
+          <svg class="icon-sun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <!-- Moon Icon (shown in light mode to switch to dark) -->
+          <svg class="icon-moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-primary btn-nav-cta">Contact Me</a>
+
+        <button
+          type="button"
+          class="hamburger"
+          id="hamburger-btn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         2. HERO SECTION
+    ========================================================== -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Open to Internships, Hackathons &amp; Collaborations</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="text-gradient">Darsh Patidar</span> — Web Developer, UI/UX Designer &amp; IoT Maker
+          </h1>
+
+          <p class="hero-subtitle">
+            2nd Year B.Tech Student at Chameli Devi Group of Institutions, Indore | Building Hardware + Software Solutions
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#projects" class="btn btn-primary btn-lg">
+              <span>View My Work</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-outline btn-lg">
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="hero-metric-item">
+              <strong>2×</strong>
+              <span>National / Project Awards</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="hero-metric-item">
+              <strong>7+</strong>
+              <span>Hackathons Participated</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="hero-metric-item">
+              <strong>HW + SW</strong>
+              <span>IoT &amp; Full-Stack Focus</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Geometric / Tech Developer Badge Card -->
+        <div class="hero-visual reveal" data-delay="120">
+          <div class="dev-badge-card glass-card">
+            <div class="dev-badge-header">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="badge-tag">DEV_PROFILE // v2.6</span>
+            </div>
+
+            <div class="avatar-stage">
+              <!-- Geometric Tech Avatar Illustration -->
+              <svg class="tech-avatar-svg" viewBox="0 0 220 200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Geometric Developer & IoT Maker Emblem for Darsh Patidar">
+                <defs>
+                  <linearGradient id="avatarGrad" x1="20" y1="20" x2="200" y2="180" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#38bdf8" />
+                    <stop offset="100%" stop-color="#06b6d4" />
+                  </linearGradient>
+                  <linearGradient id="hexFill" x1="110" y1="20" x2="110" y2="180" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22" />
+                    <stop offset="100%" stop-color="#0284c7" stop-opacity="0.06" />
+                  </linearGradient>
+                </defs>
+                <!-- Circuit traces -->
+                <path d="M18 65H50L64 80" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.6" stroke-linecap="round" />
+                <circle cx="18" cy="65" r="3.5" fill="#06b6d4" />
+                <path d="M202 65H170L156 80" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.6" stroke-linecap="round" />
+                <circle cx="202" cy="65" r="3.5" fill="#38bdf8" />
+                <path d="M24 140H56L70 125" stroke="#06b6d4" stroke-opacity="0.4" stroke-width="1.6" stroke-linecap="round" />
+                <circle cx="24" cy="140" r="3" fill="#38bdf8" />
+                <path d="M196 140H164L150 125" stroke="#06b6d4" stroke-opacity="0.4" stroke-width="1.6" stroke-linecap="round" />
+                <circle cx="196" cy="140" r="3" fill="#06b6d4" />
+
+                <!-- Outer Hexagon Shield -->
+                <path d="M110 18L178 57V135L110 174L42 135V57L110 18Z" fill="url(#hexFill)" stroke="url(#avatarGrad)" stroke-width="2" />
+                <!-- Inner dashed tech ring -->
+                <circle cx="110" cy="96" r="52" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="5 5" />
+
+                <!-- Minimal Geometric Portrait Silhouette -->
+                <circle cx="110" cy="76" r="22" fill="#0b192e" stroke="url(#avatarGrad)" stroke-width="2.2" />
+                <path d="M72 138C72 117.013 89.0132 100 110 100C130.987 100 148 117.013 148 138" fill="#0b192e" stroke="url(#avatarGrad)" stroke-width="2.2" stroke-linecap="round" />
+                <!-- Tech Visor / Code Eyes -->
+                <rect x="96" y="72" width="28" height="9" rx="4.5" fill="#0ea5e9" fill-opacity="0.25" stroke="#38bdf8" stroke-width="1.5" />
+                <circle cx="104" cy="76.5" r="1.8" fill="#38bdf8" />
+                <circle cx="116" cy="76.5" r="1.8" fill="#06b6d4" />
+
+                <!-- Code Monogram at Chest -->
+                <path d="M98 124L91 130L98 136" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M122 124L129 130L122 136" stroke="#06b6d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M113 121L107 139" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </div>
+
+            <div class="dev-badge-info">
+              <div class="dev-badge-identity">
+                <div>
+                  <h3>Darsh Patidar</h3>
+                  <p>B.Tech (2nd Year) · CDGI, Indore</p>
+                </div>
+                <span class="status-pill-mini">Active</span>
+              </div>
+
+              <div class="dev-badge-chips">
+                <span>Web Dev</span>
+                <span>UI/UX Design</span>
+                <span>IoT &amp; Embedded</span>
+              </div>
+
+              <div class="dev-badge-footer">
+                <div class="mini-stat">
+                  <span class="mini-label">Focus</span>
+                  <span class="mini-val">Smart Systems</span>
+                </div>
+                <div class="mini-stat">
+                  <span class="mini-label">Stack</span>
+                  <span class="mini-val">C++ · Python · JS</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. ABOUT ME SECTION
+    ========================================================== -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">About Me</span>
+          <h2 class="section-title">Bridging Physical Hardware &amp; Intuitive Software</h2>
+          <p class="section-subtitle">
+            Designing purposeful engineering solutions from embedded sensor nodes to clean web dashboards.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card glass-card reveal">
+            <p class="about-lead">
+              I am <strong>Darsh Patidar</strong>, a <strong>2nd-year B.Tech student at Chameli Devi Group of Institutions (CDGI), Indore</strong>.
+            </p>
+            <p class="about-body">
+              I am deeply passionate about combining <strong>Hardware + Software</strong>—building real-world IoT systems such as smart data center cooling and automated water management—alongside crafting <strong>clean UI/UX design</strong> and responsive <strong>full-stack web development</strong> experiences.
+            </p>
+            <p class="about-body">
+              From writing low-level embedded C/C++ firmware for sensor arrays to designing interactive telemetry interfaces and competing in national hackathons, I focus on turning technical ideas into reliable, measurable prototypes.
+            </p>
+
+            <!-- Quick Info Badges -->
+            <div class="info-badges" aria-label="Quick contact and academic badges">
+              <div class="info-badge">
+                <span class="info-badge-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                    <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                  </svg>
+                </span>
+                <div>
+                  <span class="info-badge-label">Institution</span>
+                  <span class="info-badge-value">CDGI, Indore</span>
+                </div>
+              </div>
+
+              <a href="tel:+919589754935" class="info-badge info-badge-link">
+                <span class="info-badge-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </span>
+                <div>
+                  <span class="info-badge-label">Phone</span>
+                  <span class="info-badge-value">+91 9589754935</span>
+                </div>
+              </a>
+
+              <a href="mailto:34darsh@gmail.com" class="info-badge info-badge-link">
+                <span class="info-badge-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </span>
+                <div>
+                  <span class="info-badge-label">Email</span>
+                  <span class="info-badge-value">34darsh@gmail.com</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Three Pillars Side Column -->
+          <div class="about-pillars">
+            <div class="pillar-card glass-card reveal" data-delay="80">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                  <rect x="9" y="9" width="6" height="6"></rect>
+                  <path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>IoT &amp; Smart Hardware</h3>
+                <p>Sensor telemetry, microcontroller automation, smart cooling architectures, and flood/water conservation systems.</p>
+              </div>
+            </div>
+
+            <div class="pillar-card glass-card reveal" data-delay="140">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3>Full-Stack Web Engineering</h3>
+                <p>Responsive web applications, live dashboards, real-time visualizations, and clean maintainable codebases.</p>
+              </div>
+            </div>
+
+            <div class="pillar-card glass-card reveal" data-delay="200">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+                  <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                  <path d="M2 2l7.586 7.586"></path>
+                  <circle cx="11" cy="11" r="2"></circle>
+                </svg>
+              </div>
+              <div>
+                <h3>UI/UX Systems Design</h3>
+                <p>Human-centered interfaces, clear visual hierarchy, dark/light theme systems, and interactive prototyping.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. SKILLS SECTION
+    ========================================================== -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Technical Arsenal</span>
+          <h2 class="section-title">Skills &amp; Proficiency</h2>
+          <p class="section-subtitle">
+            Core languages and design disciplines powering my hardware prototypes and web applications.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card glass-card reveal" data-skill="85">
+            <div class="skill-top">
+              <div class="skill-meta">
+                <span class="skill-badge">SYS</span>
+                <div>
+                  <h3>C</h3>
+                  <span class="skill-sub">Embedded &amp; Systems</span>
+                </div>
+              </div>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-track" role="progressbar" aria-label="C proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="85">
+              <div class="skill-fill"></div>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-delay="50" data-skill="85">
+            <div class="skill-top">
+              <div class="skill-meta">
+                <span class="skill-badge">OOP</span>
+                <div>
+                  <h3>C++</h3>
+                  <span class="skill-sub">Firmware &amp; Logic</span>
+                </div>
+              </div>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-track" role="progressbar" aria-label="C++ proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="85">
+              <div class="skill-fill"></div>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-delay="100" data-skill="92">
+            <div class="skill-top">
+              <div class="skill-meta">
+                <span class="skill-badge">WEB</span>
+                <div>
+                  <h3>HTML5</h3>
+                  <span class="skill-sub">Semantic Markup</span>
+                </div>
+              </div>
+              <span class="skill-percent">92%</span>
+            </div>
+            <div class="skill-track" role="progressbar" aria-label="HTML5 proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="92">
+              <div class="skill-fill"></div>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-delay="150" data-skill="90">
+            <div class="skill-top">
+              <div class="skill-meta">
+                <span class="skill-badge">UI</span>
+                <div>
+                  <h3>CSS3</h3>
+                  <span class="skill-sub">Responsive &amp; Glassmorphism</span>
+                </div>
+              </div>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="skill-track" role="progressbar" aria-label="CSS3 proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90">
+              <div class="skill-fill"></div>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-delay="200" data-skill="82">
+            <div class="skill-top">
+              <div class="skill-meta">
+                <span class="skill-badge">DATA</span>
+                <div>
+                  <h3>Python</h3>
+                  <span class="skill-sub">Automation &amp; Telemetry</span>
+                </div>
+              </div>
+              <span class="skill-percent">82%</span>
+            </div>
+            <div class="skill-track" role="progressbar" aria-label="Python proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="82">
+              <div class="skill-fill"></div>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-delay="250" data-skill="80">
+            <div class="skill-top">
+              <div class="skill-meta">
+                <span class="skill-badge">JS</span>
+                <div>
+                  <h3>JavaScript</h3>
+                  <span class="skill-sub">DOM &amp; Interactive Logic</span>
+                </div>
+              </div>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-track" role="progressbar" aria-label="JavaScript proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80">
+              <div class="skill-fill"></div>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal skill-card--wide" data-delay="300" data-skill="88">
+            <div class="skill-top">
+              <div class="skill-meta">
+                <span class="skill-badge">UX</span>
+                <div>
+                  <h3>UI/UX Design</h3>
+                  <span class="skill-sub">Wireframing, Design Systems &amp; Prototyping</span>
+                </div>
+              </div>
+              <span class="skill-percent">88%</span>
+            </div>
+            <div class="skill-track" role="progressbar" aria-label="UI/UX Design proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="88">
+              <div class="skill-fill"></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. INTERACTIVE BONUS SECTION — AQUAZERO LIVE DEMO
+    ========================================================== -->
+    <section class="demo section" id="live-demo">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Interactive Telemetry Simulator</span>
+          <h2 class="section-title">Aquazero: Live Data Center Cooling Demo</h2>
+          <p class="section-subtitle">
+            Test how <strong>Aquazero — Smart Data Center Cooling System</strong> responds dynamically to compute load spikes in real time.
+          </p>
+        </div>
+
+        <div class="aquazero-console glass-card reveal" id="aquazero-console">
+          <!-- Console Header Bar -->
+          <div class="console-topbar">
+            <div class="console-identity">
+              <span class="live-indicator" aria-hidden="true">
+                <span class="live-dot"></span> LIVE TELEMETRY
+              </span>
+              <h3>Aquazero Thermal Control Node #DC-01</h3>
+            </div>
+
+            <div class="cooling-status-badge status-optimal" id="cooling-status-badge" role="status" aria-live="polite">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="cooling-status-text">Cooling ON - Optimal</span>
+            </div>
+          </div>
+
+          <!-- 4 Primary Telemetry Readouts -->
+          <div class="telemetry-grid">
+            <div class="telemetry-card" id="card-temp">
+              <div class="telemetry-header">
+                <span class="telemetry-label">Server Rack Temperature</span>
+                <span class="telemetry-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"></path>
+                  </svg>
+                </span>
+              </div>
+              <div class="telemetry-value-row">
+                <span class="telemetry-value" id="rack-temp-value">28.0°C</span>
+                <span class="telemetry-delta" id="rack-temp-delta">Target ≤ 32°C</span>
+              </div>
+              <div class="mini-meter">
+                <div class="mini-meter-fill" id="temp-meter-fill" style="width: 35%"></div>
+              </div>
+            </div>
+
+            <div class="telemetry-card">
+              <div class="telemetry-header">
+                <span class="telemetry-label">Cooling Status</span>
+                <span class="telemetry-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93 4.93 19.07"></path>
+                  </svg>
+                </span>
+              </div>
+              <div class="telemetry-value-row">
+                <span class="telemetry-value telemetry-value--status" id="cooling-mode-text">Cooling ON - Optimal</span>
+              </div>
+              <p class="telemetry-caption" id="cooling-subcaption">Closed-loop PID liquid cooling steady</p>
+            </div>
+
+            <div class="telemetry-card">
+              <div class="telemetry-header">
+                <span class="telemetry-label">Water Flow Rate</span>
+                <span class="telemetry-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+                  </svg>
+                </span>
+              </div>
+              <div class="telemetry-value-row">
+                <span class="telemetry-value" id="flow-rate-value">12.4 L/min</span>
+                <span class="telemetry-delta" id="pump-rpm-text">Pump: 42% PWM</span>
+              </div>
+              <div class="mini-meter">
+                <div class="mini-meter-fill mini-meter-fill--cyan" id="flow-meter-fill" style="width: 42%"></div>
+              </div>
+            </div>
+
+            <div class="telemetry-card">
+              <div class="telemetry-header">
+                <span class="telemetry-label">Power Saved (%)</span>
+                <span class="telemetry-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                  </svg>
+                </span>
+              </div>
+              <div class="telemetry-value-row">
+                <span class="telemetry-value text-emerald" id="power-saved-value">41.8%</span>
+                <span class="telemetry-delta">vs. Legacy Air CRAC</span>
+              </div>
+              <div class="mini-meter">
+                <div class="mini-meter-fill mini-meter-fill--emerald" id="power-meter-fill" style="width: 84%"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Visualization & Control Panel -->
+          <div class="console-workspace">
+            <!-- Left: Thermal Rack & Live Sparkline -->
+            <div class="console-visual-pane">
+              <div class="pane-header">
+                <span>Thermal Trend &amp; Server Rack Array</span>
+                <span class="load-readout">Compute Load: <strong id="load-percent-label">38%</strong></span>
+              </div>
+
+              <!-- Live SVG Thermal Graph -->
+              <div class="chart-wrap">
+                <svg id="thermal-chart" viewBox="0 0 420 110" preserveAspectRatio="none" role="img" aria-label="Real-time server rack temperature chart">
+                  <defs>
+                    <linearGradient id="chartAreaGrad" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35" />
+                      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.0" />
+                    </linearGradient>
+                  </defs>
+                  <line x1="0" y1="30" x2="420" y2="30" stroke="currentColor" stroke-opacity="0.12" stroke-dasharray="4 4" />
+                  <line x1="0" y1="70" x2="420" y2="70" stroke="currentColor" stroke-opacity="0.12" stroke-dasharray="4 4" />
+                  <path id="chart-area" d="" fill="url(#chartAreaGrad)" />
+                  <path id="chart-line" d="" fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <div class="chart-labels">
+                  <span>-30s</span>
+                  <span>34°C Warning Threshold</span>
+                  <span>Now</span>
+                </div>
+              </div>
+
+              <!-- Mini Rack Thermal Nodes -->
+              <div class="rack-nodes" aria-label="Server blade thermal zones">
+                <div class="rack-node">
+                  <span>Blade A1</span>
+                  <strong id="blade-a1">27.6°C</strong>
+                </div>
+                <div class="rack-node">
+                  <span>Blade B2</span>
+                  <strong id="blade-b2">28.2°C</strong>
+                </div>
+                <div class="rack-node">
+                  <span>Blade C3</span>
+                  <strong id="blade-c3">28.5°C</strong>
+                </div>
+                <div class="rack-node">
+                  <span>Chiller Loop</span>
+                  <strong id="chiller-loop">19.4°C</strong>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: Judge / Interactive Controls -->
+            <div class="console-controls-pane">
+              <div class="control-group">
+                <div class="slider-header">
+                  <label for="workload-slider">Server Workload Intensity</label>
+                  <span class="slider-value" id="slider-load-badge">38% Load</span>
+                </div>
+                <input
+                  type="range"
+                  id="workload-slider"
+                  min="20"
+                  max="100"
+                  value="38"
+                  aria-label="Simulate server workload percentage"
+                />
+                <div class="slider-scale">
+                  <span>20% Idle</span>
+                  <span>60% Moderate</span>
+                  <span>100% Peak Spike</span>
+                </div>
+              </div>
+
+              <div class="control-buttons">
+                <button type="button" class="btn btn-warning" id="btn-load-spike">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+                  </svg>
+                  <span>Simulate Server Load Spike</span>
+                </button>
+                <button type="button" class="btn btn-outline" id="btn-reset-load">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
+                    <path d="M3 3v5h5"></path>
+                  </svg>
+                  <span>Reset Normal Load</span>
+                </button>
+              </div>
+
+              <div class="telemetry-log" id="telemetry-log" aria-live="polite">
+                <span class="log-prefix">[SYS]</span> Aquazero PID controller active. Baseline rack temp stabilized near 28°C.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. PROJECTS SECTION (MODAL ON CLICK)
+    ========================================================== -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Featured Engineering Work</span>
+          <h2 class="section-title">Selected Projects</h2>
+          <p class="section-subtitle">
+            Click any project card to inspect full architecture highlights, problem statement, and demo links.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article
+            class="project-card glass-card reveal"
+            data-project-id="aquazero"
+            tabindex="0"
+            role="button"
+            aria-label="Open details for Aquazero — Smart Data Center Cooling System"
+          >
+            <div class="project-card-top">
+              <div class="project-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+                  <path d="M8 14a4 4 0 0 0 4 4"></path>
+                </svg>
+              </div>
+              <span class="project-tag">Hardware + Software</span>
+            </div>
+
+            <h3 class="project-title">Aquazero — Smart Data Center Cooling System</h3>
+            <p class="project-summary">
+              Hardware + Software hybrid cooling architecture designed to reduce data center thermal load and energy consumption.
+            </p>
+
+            <div class="tech-stack">
+              <span>IoT</span>
+              <span>Sensors</span>
+              <span>Python</span>
+              <span>C++</span>
+              <span>Web Dashboard</span>
+            </div>
+
+            <div class="project-card-footer">
+              <span class="open-modal-hint">
+                View Architecture &amp; Details
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </span>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article
+            class="project-card glass-card reveal"
+            data-delay="90"
+            data-project-id="jal-suraksha"
+            tabindex="0"
+            role="button"
+            aria-label="Open details for Jal Suraksha Kavach — Smart Water Management System"
+          >
+            <div class="project-card-top">
+              <div class="project-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <path d="M12 8v8"></path>
+                  <path d="M8 12h8"></path>
+                </svg>
+              </div>
+              <span class="project-tag">IoT &amp; Conservation</span>
+            </div>
+
+            <h3 class="project-title">Jal Suraksha Kavach — Smart Water Management System</h3>
+            <p class="project-summary">
+              Real-time water level monitoring, flood alert, and automated water conservation system.
+            </p>
+
+            <div class="tech-stack">
+              <span>Embedded C/C++</span>
+              <span>IoT</span>
+              <span>Sensors</span>
+              <span>HTML/CSS/JS</span>
+            </div>
+
+            <div class="project-card-footer">
+              <span class="open-modal-hint">
+                View Architecture &amp; Details
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </span>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article
+            class="project-card glass-card reveal"
+            data-delay="180"
+            data-project-id="portfolio-ui"
+            tabindex="0"
+            role="button"
+            aria-label="Open details for Interactive Developer Portfolio & UI/UX System"
+          >
+            <div class="project-card-top">
+              <div class="project-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                  <path d="M3 9h18"></path>
+                  <path d="M9 21V9"></path>
+                </svg>
+              </div>
+              <span class="project-tag">Frontend &amp; UI/UX</span>
+            </div>
+
+            <h3 class="project-title">Interactive Developer Portfolio &amp; UI/UX System</h3>
+            <p class="project-summary">
+              Responsive dark-mode personal portfolio featuring real-time telemetry simulation and interactive modals.
+            </p>
+
+            <div class="tech-stack">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>UI/UX Design</span>
+            </div>
+
+            <div class="project-card-footer">
+              <span class="open-modal-hint">
+                View Architecture &amp; Details
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. ACHIEVEMENTS & HACKATHONS SECTION
+    ========================================================== -->
+    <section class="achievements section" id="achievements">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Recognition &amp; Hackathons</span>
+          <h2 class="section-title">Achievements &amp; Hackathons</h2>
+          <p class="section-subtitle">
+            National-level competition wins and rapid prototyping sprints across premier engineering campuses.
+          </p>
+        </div>
+
+        <!-- Highlighted Trophy Achievements -->
+        <div class="trophies-grid">
+          <article class="trophy-card glass-card reveal">
+            <div class="trophy-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                <path d="M4 22h16"></path>
+                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+              </svg>
+            </div>
+            <div class="trophy-content">
+              <span class="award-rank">All Over India · 2nd Prize</span>
+              <h3>IIT Indore — All Over India 2nd Prize</h3>
+              <p>Secured 2nd position nationwide at IIT Indore competing among top student engineering teams with an integrated hardware-software solution.</p>
+            </div>
+          </article>
+
+          <article class="trophy-card glass-card reveal" data-delay="100">
+            <div class="trophy-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                <path d="M4 22h16"></path>
+                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+              </svg>
+            </div>
+            <div class="trophy-content">
+              <span class="award-rank">Best Project Honor</span>
+              <h3>Shri Vaishnav Institute of Management &amp; Science (SVIMS) — Best Project Award</h3>
+              <p>Awarded Best Project for practical innovation, system architecture, and compelling live prototype demonstration at SVIMS.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Hackathons Participated -->
+        <div class="hackathons-wrapper reveal" data-delay="120">
+          <h3 class="hackathons-heading">Hackathons Participated</h3>
+          <div class="hackathons-grid">
+            <div class="hackathon-badge glass-card">
+              <span class="hack-dot" aria-hidden="true"></span>
+              <div class="hack-info">
+                <strong>Smart India Hackathon (SIH) 2025</strong>
+                <span>National Innovation Sprint</span>
+              </div>
+            </div>
+
+            <div class="hackathon-badge glass-card">
+              <span class="hack-dot" aria-hidden="true"></span>
+              <div class="hack-info">
+                <strong>Smart India Hackathon (SIH) 2026</strong>
+                <span>National Innovation Sprint</span>
+              </div>
+            </div>
+
+            <div class="hackathon-badge glass-card">
+              <span class="hack-dot" aria-hidden="true"></span>
+              <div class="hack-info">
+                <strong>Hack Wave</strong>
+                <span>Product &amp; Software Build</span>
+              </div>
+            </div>
+
+            <div class="hackathon-badge glass-card">
+              <span class="hack-dot" aria-hidden="true"></span>
+              <div class="hack-info">
+                <strong>Sustainability Hackathon</strong>
+                <span>Green Tech &amp; Conservation</span>
+              </div>
+            </div>
+
+            <div class="hackathon-badge glass-card">
+              <span class="hack-dot" aria-hidden="true"></span>
+              <div class="hack-info">
+                <strong>SVIM Hackathon</strong>
+                <span>Hardware + Software Challenge</span>
+              </div>
+            </div>
+
+            <div class="hackathon-badge glass-card">
+              <span class="hack-dot" aria-hidden="true"></span>
+              <div class="hack-info">
+                <strong>Nexathon (IPS Academy)</strong>
+                <span>Inter-College Tech Marathon</span>
+              </div>
+            </div>
+
+            <div class="hackathon-badge glass-card">
+              <span class="hack-dot" aria-hidden="true"></span>
+              <div class="hack-info">
+                <strong>Goa Buildathon</strong>
+                <span>Rapid Prototype Showcase</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. CONTACT SECTION
+    ========================================================== -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Get In Touch</span>
+          <h2 class="section-title">Let's Build Something Impactful</h2>
+          <p class="section-subtitle">
+            Reach out for project collaborations, hackathon teams, UI/UX work, or IoT prototyping.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left: Direct Contact Details -->
+          <div class="contact-info glass-card reveal">
+            <h3>Direct Contact Details</h3>
+            <p class="contact-intro">
+              Prefer direct email or phone? Use any of the verified details below or send a message directly via the form.
+            </p>
+
+            <ul class="contact-detail-list">
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                  </svg>
+                </span>
+                <div>
+                  <span class="detail-label">Name</span>
+                  <strong class="detail-value">Darsh Patidar</strong>
+                </div>
+              </li>
+
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </span>
+                <div>
+                  <span class="detail-label">Email</span>
+                  <a href="mailto:34darsh@gmail.com" class="detail-value detail-link">34darsh@gmail.com</a>
+                </div>
+              </li>
+
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </span>
+                <div>
+                  <span class="detail-label">Phone</span>
+                  <a href="tel:+919589754935" class="detail-value detail-link">9589754935</a>
+                </div>
+              </li>
+
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                    <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                  </svg>
+                </span>
+                <div>
+                  <span class="detail-label">College</span>
+                  <strong class="detail-value">Chameli Devi Group of Institutions, Indore</strong>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Right: Functional Contact Form -->
+          <form class="contact-form glass-card reveal" id="contact-form" data-delay="100" novalidate>
+            <h3>Send a Message</h3>
+
+            <div class="form-field">
+              <label for="visitor-name">Visitor's Name</label>
+              <input
+                type="text"
+                id="visitor-name"
+                name="name"
+                placeholder="Enter your full name"
+                required
+                autocomplete="name"
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="visitor-email">Visitor's Email</label>
+              <input
+                type="email"
+                id="visitor-email"
+                name="email"
+                placeholder="you@example.com"
+                required
+                autocomplete="email"
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="visitor-message">Message / Description</label>
+              <textarea
+                id="visitor-message"
+                name="message"
+                rows="5"
+                placeholder="Tell me about your project, hackathon idea, or opportunity..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg btn-submit">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+              <span>Send Message via Email</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       9. FOOTER
+  ========================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="footer-brand">Darsh Patidar</span>
+        <p class="copyright">&copy; 2026 Darsh Patidar. All Rights Reserved.</p>
+      </div>
+
+      <div class="footer-actions">
+        <a
+          href="https://www.linkedin.com/in/darsh-patidar-363532344/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-linkedin"
+          aria-label="Visit Darsh Patidar on LinkedIn"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+          </svg>
+          <span>LinkedIn</span>
+        </a>
+
+        <a href="mailto:34darsh@gmail.com" class="icon-btn" aria-label="Email Darsh Patidar" title="Email: 34darsh@gmail.com">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+          </svg>
+        </a>
+
+        <a href="tel:+919589754935" class="icon-btn" aria-label="Call Darsh Patidar" title="Phone: +91 9589754935">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+        </a>
+
+        <a href="#home" class="icon-btn back-to-top" aria-label="Back to top" title="Back to Top">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="m18 15-6-6-6 6"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       PROJECT DETAIL MODAL POPUP
+  ========================================================== -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog glass-card">
+      <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close project details">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="modal-header">
+        <span class="project-tag" id="modal-category">Category</span>
+        <h3 id="modal-title">Project Title</h3>
+        <p class="modal-summary" id="modal-summary"></p>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-section">
+          <h4>Problem Solved</h4>
+          <p id="modal-problem"></p>
+        </div>
+
+        <div class="modal-section">
+          <h4>Architecture Highlights</h4>
+          <ul class="modal-highlights" id="modal-highlights"></ul>
+        </div>
+
+        <div class="modal-section">
+          <h4>Tech Stack</h4>
+          <div class="tech-stack" id="modal-tech"></div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <a href="#" class="btn btn-outline" id="modal-github-link" target="_blank" rel="noopener noreferrer">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61a3.18 3.18 0 0 0-1.33-1.76c-1.09-.74.08-.73.08-.73a2.52 2.52 0 0 1 1.84 1.24 2.55 2.55 0 0 0 3.49 1 2.55 2.55 0 0 1 .76-1.6c-2.67-.3-5.47-1.33-5.47-5.93a4.64 4.64 0 0 1 1.24-3.22 4.3 4.3 0 0 1 .12-3.18s1-.32 3.3 1.23a11.38 11.38 0 0 1 6 0c2.29-1.55 3.29-1.23 3.29-1.23a4.3 4.3 0 0 1 .12 3.18 4.63 4.63 0 0 1 1.23 3.22c0 4.61-2.81 5.63-5.48 5.92a2.86 2.86 0 0 1 .81 2.22v3.29c0 .32.22.69.82.58A12 12 0 0 0 12 .5z"></path>
+          </svg>
+          <span>GitHub Repository</span>
+        </a>
+        <a href="#" class="btn btn-primary" id="modal-demo-link">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+            <polyline points="15 3 21 3 21 9"></polyline>
+            <line x1="10" y1="14" x2="21" y2="3"></line>
+          </svg>
+          <span>Live Demo</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       TOAST NOTIFICATION
+  ========================================================== -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <span class="toast-icon" id="toast-icon" aria-hidden="true">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+        <polyline points="20 6 9 17 4 12"></polyline>
+      </svg>
+    </span>
+    <div class="toast-content">
+      <strong id="toast-title">Notification</strong>
+      <p id="toast-message"></p>
+    </div>
+    <button type="button" class="toast-close" id="toast-close" aria-label="Dismiss notification">&times;</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
